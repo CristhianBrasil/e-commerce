@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+<body>
+
+<header class="header">
+    <input type="text" id="search" placeholder="Pesquisar..." class="search-input">
+    
+
+    <div class="cart-container">
+        <span class="material-symbols-outlined icon">shopping_cart_checkout</span>
+        <span id="cart-count" class="cart-count">0</span>
+    </div>
+</header>
+
+<main id="produto-card"></main>
+
+<footer class="footer">Todos direitos reservados</footer>
+
+<div id="modalQR" class="modal">
+    <div class="modal-content">
+        <span id="fecharQR" class="close">&times;</span>
+        <h2>Pagamento</h2>
+        <p>Aponte a câmera para o QR Code:</p>
+        <img id="qr-img" src="" class="qrcode">
+    </div>
+</div>
+
+<div id="modalCarrinho" class="modal">
+    <div class="modal-content">
+        <span id="fecharCarrinho" class="close">&times;</span>
+        <h2>Seu Carrinho</h2>
+        <div id="lista-carrinho"></div>
+        <h3 id="total-carrinho"></h3>
+
+        <!-- BOTÃO FINALIZAR COMPRA -->
+        <button id="btn-finalizar" class="btn-comprar" style="width:100%; margin-top:10px;">
+            Finalizar Compra
+        </button>
+    </div>
+</div>
+
+<div style="text-align:center; margin:30px;">
+    <button id="btn-carregar" class="btn-carregar">Carregar mais produtos</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
